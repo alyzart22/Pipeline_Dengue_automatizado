@@ -3,7 +3,11 @@
 ### Plataforma de integración y visualización de datos genómicos,
 ### epidemiológicos y climáticos del dengue
 
-**Desarrollo e investigación: Dra. Alida Esmeralda Zárate Jiménez**  
+**Desarrollo de la herrameinta : Dra. Alida Esmeralda Zárate Jiméne**  
+**Investigación: Dra. Alida Esmeralda Zárate Jiméne y Dra. Blanca Itzelt Taboada Ramírez**  
+Instituto de Biotecnología, Universidad Nacional Autónoma de México
+(IBt-UNAM).
+**Asesora del proyecto: Dra. Blanca Itzelt Taboada Ramírez**  
 Instituto de Biotecnología, Universidad Nacional Autónoma de México
 (IBt-UNAM).
 
@@ -28,7 +32,8 @@ constantemente conforme avanza la investigación.
 
 ## Acceso a la plataforma
 
-**Dashboard interactivo:** 
+**Dashboard interactivo:**  
+[https://alyzart22.github.io/Pipeline_Dengue_automatizado/](https://alyzart22.github.io/Pipeline_Dengue_automatizado/)
 
 ## Última actualización de los datos
 
