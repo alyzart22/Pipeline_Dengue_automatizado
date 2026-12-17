@@ -2,9 +2,9 @@
 ### Plataforma de integración y visualización de datos genómicos,
 ### epidemiológicos y climáticos del dengue
 
-**Desarrollo de la herramienta : Dra. Alida Esmeralda Zárate Jiméne**  
+**Desarrollo de la herramienta : Dra. Alida Esmeralda Zárate Jiménez**  
 
-**Investigación: Dra. Alida Esmeralda Zárate Jiméne y Dra. Blanca Itzelt Taboada Ramírez**  
+**Investigación: Dra. Alida Esmeralda Zárate Jiménez y Dra. Blanca Itzelt Taboada Ramírez**  
 
 **Asesora del proyecto: Dra. Blanca Itzelt Taboada Ramírez**  
 
